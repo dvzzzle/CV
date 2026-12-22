@@ -1,14 +1,14 @@
 :root {
   color-scheme: dark;
-  --bg:#087fd2; --panel:#222; --card:#292929; --border:#444;
-  --text:#f6f6f6; --muted:#bcbcbc; --accent:#62baff; --bright:#1596f3;
+  --bg:#536c7d; --panel:#20262c; --card:#252d34; --border:#3c4851;
+  --text:#f5f4f1; --muted:#bac5cd; --accent:#e0c49b; --bright:#c1a076;
   font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
 }
 * {box-sizing:border-box}
 html {scroll-behavior:smooth; scroll-padding-top:20px}
 body {margin:0; color:var(--text); font-size:15px; line-height:1.65;
   background:linear-gradient(151deg,transparent 11%,#ffffff31 11.07%,transparent 11.2%),
-             linear-gradient(147deg,#0864ad,#0a8ee7 55%,#086ab9);}
+             linear-gradient(147deg,#445767,#748c9a 55%,#405564);}
 a {color:inherit; text-decoration:none;}
 a:hover {color:var(--accent)}
 a:focus-visible, summary:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
@@ -22,19 +22,19 @@ em {font-style:normal}
 .header {width:min(1280px,calc(100% - 86px));display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:29px}
 .brand {display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:700;line-height:1.3}
 .brand small {display:none}
-.mono {display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;background:#087ed6;color:white;font-size:19px}
+.mono {display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;background:#4a6273;color:white;font-size:19px}
 .header nav {display:flex;align-items:center;justify-content:flex-end;column-gap:clamp(16px,3vw,40px);row-gap:2px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
 .header nav a {padding-block:7px}
 .header nav a:first-child {color:var(--text)}
 .hero {width:min(850px,calc(100% - 100px));display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);
   align-items:center;gap:clamp(30px,5vw,60px);padding-block:clamp(70px,8.5vw,112px) clamp(58px,8vw,101px)}
-.portrait {width:100%;aspect-ratio:1;border:clamp(9px,1.3vw,15px) solid #494949;border-radius:50%;
+.portrait {width:100%;aspect-ratio:1;border:clamp(9px,1.3vw,15px) solid #566675;border-radius:50%;
   box-shadow:0 12px 30px #0009;overflow:hidden;}
 .portrait-inner {height:100%;display:grid;place-items:center;
   background:radial-gradient(circle at 30% 17%,#797979,#373737 56%,#252525 86%);}
 .portrait-inner span {font-weight:750;font-size:clamp(49px,7vw,100px);letter-spacing:-.08em;
   padding-inline-end:.08em;color:#e8e8e8;text-shadow:0 3px 16px #0006}
-.portrait img {width:100%;height:100%;object-fit:cover}
+.portrait img {display:block;width:100%;height:100%;min-height:0;object-fit:cover}
 .hero-role {font-size:14px;color:var(--muted);margin-bottom:4px}
 h1 {font-size:clamp(30px,4.35vw,62px);letter-spacing:-.047em;line-height:1.04;font-weight:800;text-wrap:balance;}
 .hero-intro {color:var(--muted);margin-top:17px;font-size:14px;max-width:435px}
@@ -42,7 +42,7 @@ h1 {font-size:clamp(30px,4.35vw,62px);letter-spacing:-.047em;line-height:1.04;fo
 .actions a {display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:7px 17px;border-radius:999px;
   border:2px solid #757575;color:var(--text);font-size:13px;transition:background .16s,border-color .16s;}
 .actions .button {border-color:var(--bright)}
-.actions a:hover {background:#353535;border-color:var(--accent)}
+.actions a:hover {background:#303a43;border-color:var(--accent)}
 .hero-note {display:flex;flex-wrap:wrap;gap:4px 12px;color:var(--muted);font-size:11px;margin-top:16px}
 .hero-note span+span::before {content:"•";color:var(--accent);margin-right:12px}
 h2 {font-size:clamp(24px,3vw,36px);line-height:1.18;letter-spacing:-.026em}
@@ -61,7 +61,7 @@ h2::after {content:"";display:block;width:46px;height:2px;background:var(--brigh
 .job:last-child {padding-bottom:0}
 .job-meta {color:var(--muted);font-size:13px}
 .stack {display:block;margin-top:8px;color:var(--accent);overflow-wrap:anywhere}
-.current-label {display:inline-block;font-size:11px;padding:2px 8px;border:1px solid #356f99;border-radius:99px;color:var(--accent);margin-bottom:9px}
+.current-label {display:inline-block;font-size:11px;padding:2px 8px;border:1px solid #826e55;border-radius:99px;color:var(--accent);margin-bottom:9px}
 .job h3 {font-size:22px;line-height:1.3}
 .role {font-weight:550;color:var(--accent);margin:5px 0 11px}
 .about-co {font-size:14px;color:var(--muted);margin-bottom:12px}
@@ -73,7 +73,7 @@ summary::-webkit-details-marker {display:none}
 summary span {font-size:19px;color:var(--accent)}
 details[open] summary span {transform:rotate(45deg)}
 details p, .job details ul {margin-top:9px;color:var(--muted)}
-.education, .contact {background:#252525;border-block:1px solid var(--border);padding-block:54px}
+.education, .contact {background:var(--card);border-block:1px solid var(--border);padding-block:54px}
 .education h2,.skills h2 {margin-bottom:26px}
 .study {display:grid;grid-template-columns:minmax(85px,145px) 1fr;gap:20px;border-top:1px solid var(--border);padding-block:16px}
 .study-year {font-size:17px;font-weight:650;color:var(--accent)}
@@ -128,7 +128,7 @@ footer {margin-top:38px;padding:17px 0;display:flex;justify-content:space-betwee
   *,*::before,*::after {transition:none!important}
 }
 @media print {
-  :root {color-scheme:light;--text:#222;--muted:#444;--accent:#0f5189;--border:#bbb}
+  :root {color-scheme:light;--text:#222;--muted:#444;--accent:#42596b;--border:#bbb}
   body,.page-shell,.education,.contact {background:#fff}
   .page-shell {width:100%;margin:0;border:0;border-radius:0;box-shadow:none;overflow:visible}
   .header nav,.actions,.portrait,.save-contact,footer,.skip {display:none}
