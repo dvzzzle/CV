@@ -138,3 +138,29 @@ footer {margin-top:38px;padding:17px 0;display:flex;justify-content:space-betwee
   .highlights,.experience,.education,.skills,.contact {padding-block:18px}
   .job,.study {break-inside:avoid}
 }
+
+/* Audience switch and portfolio */
+[hidden] {display:none!important}
+.mode-wrap {display:flex;justify-content:center;margin-top:31px}
+.mode-switch {display:inline-flex;gap:4px;padding:4px;border:1px solid var(--border);border-radius:999px;background:#1a2025}
+.mode-switch a {display:flex;align-items:center;justify-content:center;min-height:44px;padding:6px 21px;border-radius:999px;color:var(--muted);font-size:14px;font-weight:650;}
+.mode-switch a:hover {color:var(--text);background:var(--card)}
+.mode-switch a[aria-current="true"] {background:var(--accent);color:#20262c}
+.mode-wrap+.hero {padding-top:clamp(47px,6.8vw,89px)}
+.project-section {padding-block:52px;border-top:1px solid var(--border)}
+.project-lead {max-width:65ch;color:var(--muted);margin:14px 0 0;font-size:16px}
+.project-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:25px}
+.project-card {border:1px solid var(--border);border-radius:16px;background:var(--card);padding:21px 23px;}
+.project-card h3 {font-size:20px;line-height:1.28;margin-bottom:8px}
+.project-card p {font-size:16px;color:var(--muted);}
+.project-card .project-kicker {font-size:13px;font-weight:650;color:var(--accent);margin-bottom:6px}
+.project-card .project-stack {font-size:13px;color:var(--accent);margin-top:13px}
+@media(max-width:720px) {
+  .mode-wrap {margin-top:23px}
+  .mode-wrap+.hero {padding-top:35px}
+  .mode-switch a {padding-inline:13px}
+  .project-section {padding-block:34px}
+  .project-grid {grid-template-columns:minmax(0,1fr);gap:10px}
+  .project-card {padding:17px}
+}
+@media print {.mode-wrap {display:none}.project-card {break-inside:avoid;background:#fff}.project-grid {display:block}.project-card+.project-card {margin-top:10px}}

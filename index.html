@@ -11,7 +11,8 @@
   <meta property="og:title" content="Георгий Гильманшин · Руководитель ИТ-проектов">
   <meta property="og:description" content="Цифровые продукты для госсектора и банков: от требований до релизов. Опыт работы и контакты.">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=3">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="modes.js?v=4" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">К содержанию</a>
@@ -22,31 +23,43 @@
       <span class="mono" aria-hidden="true">Г</span>
       <span>Георгий Гильманшин<small>IT Project Manager</small></span>
     </a>
-    <nav aria-label="Навигация">
+    <nav aria-label="Навигация по резюме" data-content="hire">
       <a href="#about">Обо мне</a>
       <a href="#experience">Опыт</a>
       <a class="nav-hide" href="#education">Образование</a>
       <a class="nav-hide" href="#skills">Навыки</a>
       <a href="#contact">Связаться <span aria-hidden="true">↗</span></a>
     </nav>
+    <nav aria-label="Навигация по заказной разработке" data-content="projects">
+      <a href="#services">Что делаю</a><a href="#cases">Кейсы</a><a href="#project-contact">Связаться</a>
+    </nav>
   </header>
 
   <main id="main">
+    <nav class="mode-wrap wrap" aria-label="Режим визитки">
+      <div class="mode-switch"><a id="hire" href="#hire" data-mode="hire">Найм</a><a id="projects" href="#projects" data-mode="projects">Заказная разработка</a></div>
+    </nav>
     <section class="hero wrap" id="about" aria-labelledby="name">
       <div class="portrait"><div class="portrait-inner"><img src="./portrait-river.webp" alt="Георгий Гильманшин" width="592" height="609" fetchpriority="high"></div></div>
       <div class="hero-copy">
-        <p class="hero-role">Руководитель ИТ-проектов</p>
+        <p class="hero-role" data-content="hire">Руководитель ИТ-проектов</p>
+        <p class="hero-role" data-content="projects">Разработка и автоматизация для бизнеса</p>
         <h1 id="name">Георгий Гильманшин</h1>
-        <p class="hero-intro">Веду полный цикл развития веб- и аналитических систем для государственного и банковского секторов: от требований и планирования до тестирования, релизов и промышленной эксплуатации.</p>
+        <div data-content="hire"><p class="hero-intro">Веду полный цикл развития веб- и аналитических систем для государственного и банковского секторов: от требований и планирования до тестирования, релизов и промышленной эксплуатации.</p>
         <div class="actions">
           <a class="button" href="#contact">Связаться <span aria-hidden="true">↗</span></a>
           <a class="text-link" href="#experience">Мой опыт <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="hero-note"><span>Москва</span><span>MedTech</span><span>ConTech</span><span>HRtech</span><span>B2B Banking</span></div>
+        <div class="hero-note"><span>Москва</span><span>MedTech</span><span>ConTech</span><span>HRtech</span><span>B2B Banking</span></div></div>
+        <div data-content="projects">
+          <p class="hero-intro">Делаю админ-панели, Telegram-ботов и сервисы, которые связывают заявки, данные и оплату. Помогаю превратить ручной процесс или идею в инструмент, которым можно пользоваться.</p>
+          <div class="actions"><a class="button" href="#project-contact">Обсудить задачу</a><a href="#cases">Посмотреть кейсы</a></div>
+        </div>
       </div>
 
     </section>
 
+    <div data-content="hire">
     <section class="highlights wrap" aria-labelledby="highlights-heading">
       <h2 id="highlights-heading">Коротко в цифрах</h2>
       <dl class="facts-list">
@@ -224,6 +237,40 @@
       </div>
       <footer class="wrap"><span>© 2026 Георгий Гильманшин</span><a href="#top">Наверх ↑</a></footer>
     </section>
+    </div>
+    <div data-content="projects">
+      <section id="services" class="project-section wrap" aria-labelledby="services-heading">
+        <h2 id="services-heading">Что могу сделать на заказ</h2>
+        <p class="project-lead">Если заявки теряются в чатах, отчёты собираются вручную или пора проверить идею нового продукта, можно начать с одного процесса.</p>
+        <div class="project-grid"><article class="project-card"><h3>Админ-панели и учёт заказов</h3><p>Заявки, статусы, остатки и расчёт себестоимости в одном месте вместо нескольких таблиц и переписок.</p></article>
+<article class="project-card"><h3>Telegram-боты и ИИ-помощники</h3><p>Ответы по базе знаний, сбор заявок, распознавание документов и передача сложных вопросов человеку.</p></article>
+<article class="project-card"><h3>Парсеры и автоматические отчёты</h3><p>Регулярный сбор с открытых страниц и разрешённых источников, очистка данных и выгрузка в Excel или базу данных.</p></article>
+<article class="project-card"><h3>Интеграции и сервисы с подпиской</h3><p>Связать сайт, бота, CRM и платёжный сервис: заявка попадает в учёт, оплата обновляет статус, клиент получает уведомление.</p></article>
+<article class="project-card"><h3>Конструкторы и калькуляторы</h3><p>Анкета или диалог, который превращает пожелания клиента в маршрут, подборку, предварительную смету или заявку.</p></article></div>
+      </section>
+      <section id="cases" class="project-section wrap" aria-labelledby="cases-heading">
+        <h2 id="cases-heading">Из моих проектов</h2>
+        <div class="project-grid"><article class="project-card"><p class="project-kicker">Собственный продукт</p><h3>VPN-сервис с подпиской</h3><p>Собрал сервис, где клиент оформляет и продлевает подписку через Telegram. В боте предусмотрены пробный период, оплата, управление количеством устройств и реферальная программа. Отдельно настроил серверную часть и учёт подписок.</p><p class="project-stack">Telegram · Python · платежи · подписки</p></article>
+<article class="project-card"><p class="project-kicker">Внутренний веб-сервис</p><h3>«Велочка Гоу» · админ-сайт VELIA Studio</h3><p>Сделал админ-сайт для швейной студии: заказы, клиенты, остатки материалов, нормы расхода и расчёт себестоимости. Система позволяет отдельно оценить стоимость материалов до заказа и учесть их фактический расход после пошива.</p><p class="project-stack">Веб-админка · учёт материалов · себестоимость</p></article>
+<article class="project-card"><p class="project-kicker">Автоматизация данных</p><h3>Парсеры и скраперы</h3><p>Автоматизировал регулярный сбор и выгрузку данных: вместо ручного копирования из браузера скрипт собирает нужные поля и формирует Excel-файл для аналитиков.</p><p class="project-stack">Python · Selenium · Excel</p></article>
+<article class="project-card"><p class="project-kicker">Командный проект</p><h3>HR-бот с ИИ</h3><p>Руководил запуском Telegram-бота для кадровых процессов. Он отвечает на типовые вопросы по базе знаний, распознаёт документы и обменивается данными с 1С и PostgreSQL.</p><p class="project-stack">Telegram · языковые модели · RAG · OCR</p></article>
+<article class="project-card"><p class="project-kicker">Проработка продукта</p><h3>ИИ-конструктор путешествий</h3><p>Проработал сценарий конструктора: путешественник задаёт даты, бюджет и пожелания, а система предлагает маршрут по дням. Актуальные цены и наличие билетов требуют подключения отдельного источника данных.</p><p class="project-stack">Персональный маршрут · ИИ · API поставщиков</p></article></div>
+      </section>
+      <section id="project-contact" class="contact project-contact" aria-labelledby="project-contact-heading">
+        <div class="wrap contact-grid">
+          <div>
+            <h2 id="project-contact-heading">Обсудим вашу задачу</h2>
+            <p>Напишите, что сейчас делаете вручную, где хранятся данные и какой результат нужен. Предложу, что стоит автоматизировать первым и что войдёт в первый этап.</p>
+            <p>Работаю удалённо, в Москве возможны встречи. Формат и объём работ согласуем заранее.</p>
+          </div>
+          <div class="contact-links">
+            <a href="https://t.me/dvzzzle"><span><small>Telegram</small>@dvzzzle</span><span aria-hidden="true">↗</span></a>
+            <a href="mailto:dvzzzle@gmail.com"><span><small>Почта</small>dvzzzle@gmail.com</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <footer class="wrap"><span>© 2026 Георгий Гильманшин</span><a href="#projects">Наверх ↑</a></footer>
+      </section>
+    </div>
   </main>
   </div>
 </body>
